@@ -10,7 +10,7 @@ Predicting 12 lithology classes from wireline logs of 108 wells (about 1.3 milli
 
 ## Results (Random Forest)
 | Metric | Cross-validation | 10 test wells |
-|---|---|---|
+|---|---|---| 
 | Macro-F1 | 0.477 | 0.434 |
 | Balanced accuracy | 0.497 | 0.486 |
 | Accuracy | 0.708 | 0.730 |
